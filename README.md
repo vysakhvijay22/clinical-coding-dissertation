@@ -1,19 +1,9 @@
 # Automated Clinical Coding with SNOMED CT
 
-MSc Data Science dissertation at Coventry University. I investigated how GPT-3.5 Turbo could extract clinical concepts from free-text letters and map them to SNOMED CT codes.
+This was my MSc Data Science dissertation at Coventry University. I wanted to see if GPT-3.5 Turbo could read a clinical letter, pick out the relevant findings and suggest SNOMED CT codes for them. One letter could need several codes.
 
-**[Dissertation Report (PDF)](./vysakh_vijay_13125561_2023.pdf)**
+I prepared the text and code labels, tried different ways of prompting the model and compared its answers with the reference codes. The report goes through what I tried and how I checked the results.
 
-## Problem
+[Read the dissertation (PDF)](./vysakh_vijay_13125561_2023.pdf)
 
-A clinical letter can describe several conditions or findings. Assigning SNOMED CT codes requires identifying the relevant concepts in the text and mapping each to a standard term.
-
-## My contribution
-
-- Prepared text and code labels for a multi-label clinical coding task.
-- Designed and compared prompts for clinical concept extraction and SNOMED CT coding with GPT-3.5 Turbo.
-- Evaluated model outputs against reference annotations and documented the methodology and findings.
-
-## Evaluation and reproducibility
-
-The dissertation describes the data preparation, experiment setup, and evaluation results. This repository provides the report. The original implementation and clinical dataset are unavailable here.
+The original code and clinical data aren't available here.
